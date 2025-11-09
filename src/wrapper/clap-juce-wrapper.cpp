@@ -924,7 +924,7 @@ class ClapJuceWrapper : public clap::helpers::Plugin<
             }
         }
 
-        const auto success = processor->setBusesLayout(requested);
+        const auto success = processor->setBusesLayoutWithoutEnabling(requested);
         jassert(success); // failed to set default bus layout!
         juce::ignoreUnused(success);
     }
